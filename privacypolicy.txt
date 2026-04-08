@@ -1,110 +1,76 @@
 Privacy Policy
 
 This Privacy Policy describes how Myron Star Glint ("we", "our", "us") handles information when you use our mobile applications and services (“Service”).
-
 Our apps are designed for a general audience, including children under the age of 13. We are committed to protecting user privacy and ensuring a safe experience for all users.
-
 
 Personal Information:
 
 We do not directly collect or store any personal information such as your name, address, phone number, or contact details.
-
 Our apps may request certain permissions, such as:
-
 • Camera – to capture photos within the app
 • Storage / Media – to save and display images
-
 These permissions are used strictly for app functionality and not for collecting personal data. Users can manage or revoke permissions at any time through their device settings.
-
 We do not sell, share, or misuse any personal information.
-
 However, our apps use third-party services such as Google AdMob and Firebase Analytics, which may automatically collect certain information (such as device information, usage data, and advertising identifiers) under their own privacy policies to provide advertising and analytics services.
-
 
 Non-Personal Information:
 
 We may automatically collect non-personal information such as:
-
 • App usage and interaction data
 • Device type, operating system, and language
 • Crash reports and performance data
 • Advertising ID (for basic ad delivery and frequency control)
 • Network status
-
 This information is used only to improve app performance, stability, and user experience.
-
 
 Children’s Privacy:
 
 Our apps are designed for a general audience, including children under 13 years of age.
-
 We comply with Google Play Families Policy requirements and are committed to protecting children's privacy.
-
 We do not knowingly collect personal information from children.
-
 For users identified as children, we display only non-personalized ads in compliance with applicable laws such as COPPA and Google Play policies.
-
 If a parent or guardian believes that their child has provided any information, they can contact us and we will promptly delete it.
-
 
 Sharing Your Information:
 
 We do not sell or share personal information with third parties.
-
 However, third-party services such as advertising networks and analytics providers may process limited data as required for app functionality, in accordance with their own privacy policies and applicable laws.
-
 
 Ad Networks and Cross-Promotion Ads:
 
 Our apps may display ads provided by Google AdMob and other verified ad partners.
-
 • These ads may use anonymous identifiers for basic ad delivery and frequency control
 • For children, only non-personalized ads are shown
 • We do not allow interest-based personalized ads for children
-
 We may also promote our own apps and games within our apps (cross-promotion). These promotions do not collect or use any personal data.
-
 You can learn more about how Google uses data here: https://policies.google.com/technologies/ads
-
 
 Mobile Analytics:
 
 We may use analytics tools such as Firebase Analytics to understand app performance, detect crashes, and improve functionality.
-
 These tools collect aggregated and anonymous data only, and do not identify individual users.
-
 Users can control data collection preferences such as advertising ID and permissions through their device settings.
-
 
 Push Notifications:
 
 We may send occasional notifications regarding app updates, new features, or important announcements.
-
 Users can disable notifications at any time through their device settings.
-
 
 Cookies:
 
 We do not use cookies directly.
-
 However, third-party services such as advertising providers may use cookies or similar technologies to serve and measure ads.
-
 Users can manage their advertising preferences through their device settings.
-
 
 Changes to This Privacy Policy:
 
 We may update this Privacy Policy from time to time.
-
 Any changes will be posted within the app or on our website, along with an updated effective date.
-
 We encourage users to review this policy periodically.
-
 
 Disclaimer:
 
 Our apps are intended for entertainment and educational purposes.
-
 While we strive to provide a safe and reliable experience, users are encouraged to use the app responsibly. For children, parental guidance is recommended.
 
 Effective Date: April 10, 2026
@@ -112,5 +78,4 @@ Effective Date: April 10, 2026
 Contact Us:
 
 If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us: myronstarglint38@gmail.com
-
 We will respond as soon as possible.
